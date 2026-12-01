@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">AchillesJS — Intelligence. By design.</title><desc id="desc">Dark editorial banner with a geometric network diagram.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101216"/><stop offset="1" stop-color="#1b2029"/></linearGradient><clipPath id="edge"><rect width="1200" height="360" rx="18"/></clipPath></defs>
+<g clip-path="url(#edge)"><rect width="1200" height="360" fill="url(#bg)"/>
+<g stroke="#536174" stroke-width="1" opacity=".19"><path d="M0 0V360"/>
+<path d="M40 0V360"/>
+<path d="M80 0V360"/>
+<path d="M120 0V360"/>
+<path d="M160 0V360"/>
+<path d="M200 0V360"/>
+<path d="M240 0V360"/>
+<path d="M280 0V360"/>
+<path d="M320 0V360"/>
+<path d="M360 0V360"/>
+<path d="M400 0V360"/>
+<path d="M440 0V360"/>
+<path d="M480 0V360"/>
+<path d="M520 0V360"/>
+<path d="M560 0V360"/>
+<path d="M600 0V360"/>
+<path d="M640 0V360"/>
+<path d="M680 0V360"/>
+<path d="M720 0V360"/>
+<path d="M760 0V360"/>
+<path d="M800 0V360"/>
+<path d="M840 0V360"/>
+<path d="M880 0V360"/>
+<path d="M920 0V360"/>
+<path d="M960 0V360"/>
+<path d="M1000 0V360"/>
+<path d="M1040 0V360"/>
+<path d="M1080 0V360"/>
+<path d="M1120 0V360"/>
+<path d="M1160 0V360"/>
+<path d="M1200 0V360"/><path d="M0 0H1200"/>
+<path d="M0 40H1200"/>
+<path d="M0 80H1200"/>
+<path d="M0 120H1200"/>
+<path d="M0 160H1200"/>
+<path d="M0 200H1200"/>
+<path d="M0 240H1200"/>
+<path d="M0 280H1200"/>
+<path d="M0 320H1200"/>
+<path d="M0 360H1200"/></g>
+<rect width="660" height="360" fill="#101216" opacity=".93"/>
+<g fill="none" stroke="#798a9f" stroke-width="1.2" opacity=".6">
+<ellipse cx="927" cy="180" rx="220" ry="93" transform="rotate(-38 927 180)"/>
+<ellipse cx="927" cy="180" rx="220" ry="93" transform="rotate(0 927 180)"/>
+<ellipse cx="927" cy="180" rx="220" ry="93" transform="rotate(38 927 180)"/>
+<circle cx="927" cy="180" r="126" stroke-dasharray="3 7"/><path d="M697 180H1157 M927 25V335" stroke-dasharray="2 8"/>
+<path d="M754 133L827 66"/>
+<path d="M827 66L961 70"/>
+<path d="M961 70L1091 121"/>
+<path d="M1091 121L1103 235"/>
+<path d="M1103 235L990 291"/>
+<path d="M990 291L840 278"/>
+<path d="M840 278L775 222"/>
+<path d="M775 222L754 133"/>
+<path d="M754 133L927 180"/>
+<path d="M827 66L927 180"/>
+<path d="M961 70L995 150"/>
+<path d="M1091 121L995 150"/>
+<path d="M1103 235L995 150"/>
+<path d="M990 291L927 180"/>
+<path d="M840 278L862 201"/>
+<path d="M775 222L862 201"/>
+<path d="M927 180L995 150"/>
+<path d="M927 180L862 201"/>
+<path d="M995 150L862 201"/>
+<path d="M961 70L840 278"/>
+<path d="M827 66L1103 235"/>
+</g><g fill="#b9c9dd"><circle cx="754" cy="133" r="3.4"/>
+<circle cx="827" cy="66" r="3.4"/>
+<circle cx="961" cy="70" r="3.4"/>
+<circle cx="1091" cy="121" r="3.4"/>
+<circle cx="1103" cy="235" r="3.4"/>
+<circle cx="990" cy="291" r="3.4"/>
+<circle cx="840" cy="278" r="3.4"/>
+<circle cx="775" cy="222" r="3.4"/>
+<circle cx="927" cy="180" r="6"/>
+<circle cx="995" cy="150" r="3.4"/>
+<circle cx="862" cy="201" r="3.4"/></g>
+<circle cx="927" cy="180" r="16" stroke="#b9c9dd" fill="none" opacity=".8"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="54" y="52" fill="#b9c9dd" font-family="monospace" font-size="14" letter-spacing="3">ACHILLESJS / RESEARCH &amp; ENGINEERING</text>
+<path d="M54 79H108" stroke="#b9c9dd" stroke-width="2"/>
+<text x="50" y="167" fill="#f4f4f4" font-size="76" font-weight="700" letter-spacing="-3">Intelligence.</text>
+<text x="50" y="244" fill="#f4f4f4" font-size="76" font-weight="700" letter-spacing="-3">By design.</text>
+<text x="55" y="306" fill="#a2abb9" font-family="monospace" font-size="14" letter-spacing="3">RESEARCH / BUILD / DISCOVER</text>
+<text x="1139" y="328" text-anchor="end" fill="#a2abb9" font-family="monospace" font-size="11" letter-spacing="2">FIG. 01 / STRUCTURE</text></g>
+</g><rect x=".5" y=".5" width="1199" height="359" rx="18" fill="none" stroke="#454e5c"/></svg>
